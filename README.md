@@ -1,6 +1,6 @@
 # milsko-rs
 
-Safe bindings for the minimalist GUI library [https://github.com/pyrite-dev/milsko](milsko) to Rust.
+Safe bindings for the minimalist GUI library [milsko](https://github.com/pyrite-dev/milsko) to Rust.
 
 Currently does not cover 100% of the library, but does cover enough widgets for example programs to be recreated. The build script also does not support Milsko's cross compilation features.
 
